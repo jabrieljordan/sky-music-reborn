@@ -1,1 +1,1 @@
-# sky-music-reborn
+Upload index.html to a static host (e.g. GitHub Pages). Open the published HTTPS URL in Safari, then Share > Add to Home Screen. Import original JSON text sheets via Files. Key mapping assumes zero-based Key0–Key14; verify against original. Synthesized tones are placeholders. Export songbook regularly. No hosting or offline service worker included.
